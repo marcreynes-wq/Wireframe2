@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Peluquería Canina</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #ffb6b6;
+            margin: 0;
+        }
+
+        header {
+            background: #111;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 28px;
+        }
+
+        nav {
+            background: #ff8b8b;
+            padding: 10px;
+            text-align: center;
+        }
+
+        nav a {
+            margin: 0 10px;
+            color: #000;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        .seccion {
+            padding: 20px;
+            margin: 20px;
+            background: #ffd1d1;
+            border-radius: 5px;
+        }
+
+        .titulo-seccion {
+            font-size: 24px;
+            border-bottom: 2px solid #000;
+            margin-bottom: 15px;
+            padding-bottom: 5px;
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 15px;
+        }
+
+        .card {
+            background: #eee;
+            height: 120px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            border: 1px solid #ccc;
+        }
+
+        /* FORMULARIO */
+        form {
+            background: #111;
+            color: white;
+            padding: 20px;
+            border-radius: 5px;
+        }
+
+        form label {
+            display: block;
+            margin-top: 10px;
+        }
+
+        form input,
+        form textarea,
+        form select {
+            width: 100%;
+            padding: 5px;
+            margin-top: 5px;
+        }
+
+        form button {
+            margin-top: 15px;
+            padding: 8px 20px;
+            background: #ff8b8b;
+            border: none;
+            cursor: pointer;
+        }
+
+        /* SERVICIOS */
+        .grid-servicios {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 15px;
+        }
+
+        /* TABLA SUSCRIPCIÓN */
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 15px;
+        }
+
+        th, td {
+            border: 1px solid #000;
+            padding: 10px;
+            background: #ffe2e2;
+            text-align: center;
+        }
+
+        .columna-destacada {
+            background: #ff8b8b;
+            font-weight: bold;
+        }
+
+        footer {
+            background: #111;
+            color: white;
+            padding: 25px;
+            text-align: center;
+            margin-top: 40px;
+        }
+
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>PELUQUERÍA CANINA</h1>
+</header>
+
+<nav>
+    <a href="#">Productos</a>
+    <a href="#">Servicios</a>
+    <a href="#">Suscripción</a>
+</nav>
+
+<!-- SECCIÓN PRODUCTOS -->
+<section class="seccion">
+    <h2 class="titulo-seccion">PRODUCTOS – Juguetes</h2>
+    <div class="grid">
+        <div class="card">Imagen</div>
+        <div class="card">Imagen</div>
+        <div class="card">Imagen</div>
+    </div>
+</section>
+
+<section class="seccion">
+    <h2 class="titulo-seccion">PRODUCTOS – Camas</h2>
+    <div class="grid">
+        <div class="card">Imagen</div>
+        <div class="card">Imagen</div>
+        <div class="card">Imagen</div>
+    </div>
+</section>
+
+<section class="seccion">
+    <h2 class="titulo-seccion">PRODUCTOS – Comederos</h2>
+    <div class="grid">
+        <div class="card">Imagen</div>
+        <div class="card">Imagen</div>
+        <div class="card">Imagen</div>
+        <div class="card">Imagen</div>
+    </div>
+</section>
+
+<!-- FORMULARIO -->
+<section class="seccion">
+    <h2 class="titulo-seccion">Formulario de Contacto</h2>
+
+    <form>
+        <label>Nombre:</label>
+        <input type="text">
+
+        <label>Correo Electrónico:</label>
+        <input type="email">
+
+        <label>Mensaje:</label>
+        <textarea rows="4"></textarea>
+
+        <button>Enviar</button>
+    </form>
+</section>
+
+<!-- SERVICIOS -->
+<section class="seccion">
+    <h2 class="titulo-seccion">SERVICIOS – Peluquería</h2>
+
+    <div class="grid-servicios">
+        <div class="card">Corte de pelo</div>
+        <div class="card">Baño</div>
+        <div class="card">Limpieza oídos</div>
+        <div class="card">Uñas</div>
+    </div>
+</section>
+
+<!-- SUSCRIPCIÓN -->
+<section class="seccion">
+    <h2 class="titulo-seccion">SUSCRIPCIÓN</h2>
+
+    <table>
+        <tr>
+            <th>9,99 €/mes</th>
+            <th class="columna-destacada">19,95 €/mes</th>
+            <th>49,00 €/mes</th>
+        </tr>
+
+        <tr>
+            <td>Incluye baño mensual</td>
+            <td class="columna-destacada">Baño + corte</td>
+            <td>Peluquería completa</td>
+        </tr>
+
+        <tr>
+            <td>Pequeñas mascotas</td>
+            <td class="columna-destacada">Medianas</td>
+            <td>Grandes</td>
+        </tr>
+    </table>
+</section>
+
+<footer>
+    <p>Peluquería Canina – 2025<br>Instagram · Facebook · Twitter</p>
+</footer>
+
+</body>
+</html>
